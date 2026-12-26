@@ -1,0 +1,629 @@
+{
+  "asOfKey": "2026-12-26T15",
+  "asOfLabel": "2026年12月26日 15時現在",
+  "fetchedAt": "2026-12-26T06:13:31.991Z",
+  "headline": "各地区における輸送障害に伴う列車遅延について",
+  "incidents": [
+    {
+      "ongoing": false,
+      "regions": [
+        "近畿"
+      ],
+      "text": "(1)2026年12月24日(木)5時40分～6時33分 山陽線 相生～有年駅間(兵庫県) 鹿と列車の接触(遅れ)"
+    },
+    {
+      "ongoing": false,
+      "regions": [
+        "近畿"
+      ],
+      "text": "(2)2026年12月24日(木)19時35分～22時10分 山陽線 竜野～相生駅間(兵庫県) 猪と列車の接触(遅れ)"
+    },
+    {
+      "ongoing": false,
+      "regions": [
+        "北海道"
+      ],
+      "text": "(3)2026年12月24日(木)23時34分～25日(金)0時09分 室蘭線 萩野～北吉原駅間(北海道) 鹿と列車の接触(遅れ)"
+    },
+    {
+      "ongoing": false,
+      "regions": [
+        "東北"
+      ],
+      "text": "(4)2026年12月25日(金)12時11分～26日(土)5時35分 東北線 仙台地区 大雪(遅れ)"
+    },
+    {
+      "ongoing": false,
+      "regions": [
+        "甲信越・北陸"
+      ],
+      "text": "(5)2026年12月25日(金)19時53分～26日(土)5時10分 信越線 新潟地区 強風(遅れ)"
+    },
+    {
+      "ongoing": true,
+      "regions": [
+        "東北",
+        "甲信越・北陸"
+      ],
+      "text": "(6)2026年12月25日(金)22時15分～ 羽越線 新潟・秋田地区 強風(遅れ)"
+    },
+    {
+      "ongoing": false,
+      "regions": [
+        "北海道"
+      ],
+      "text": "(7)2026年12月25日(金)23時45分～26日(土)5時47分 函館線 桔梗～函館貨物駅間(北海道) 輸送障害(遅れ)"
+    },
+    {
+      "ongoing": false,
+      "regions": [
+        "中部"
+      ],
+      "text": "(8)2026年12月26日(土)0時00分～3時24分 東海道線 函南～沼津駅間(静岡県) 強風(遅れ)"
+    },
+    {
+      "ongoing": false,
+      "regions": [
+        "中部"
+      ],
+      "text": "(9)2026年12月26日(土)1時30分～3時08分 東海道線 原駅構内(静岡県) 輸送障害(遅れ)"
+    },
+    {
+      "ongoing": true,
+      "regions": [
+        "北海道"
+      ],
+      "text": "(10)2026年12月26日(土)1時40分～ 函館線 掛澗～渡島砂原駅間(北海道) 輸送障害(遅れ)"
+    },
+    {
+      "ongoing": false,
+      "regions": [
+        "中部"
+      ],
+      "text": "(11)2026年12月26日(土)4時30分～4時45分 東海道線 南荒尾信号場～関ケ原駅間(岐阜県) 鹿と列車の接触(遅れ)"
+    },
+    {
+      "ongoing": true,
+      "regions": [
+        "北海道"
+      ],
+      "text": "(12)2026年12月26日(土)4時30分～ 北海道各地 大雪(遅れ)"
+    },
+    {
+      "ongoing": false,
+      "regions": [
+        "近畿"
+      ],
+      "text": "(13)2026年12月26日(土)10時24分～10時58分 東海道線 吹田貨物ターミナル駅構内(大阪府) 輸送障害(遅れ)"
+    },
+    {
+      "ongoing": false,
+      "regions": [
+        "中国"
+      ],
+      "text": "(14)2026年12月26日(土)12時25分～14時22分 山陽線 島田駅構内(山口県) 輸送障害(遅れ)"
+    }
+  ],
+  "trains": [
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "福岡タ",
+      "finished": false,
+      "location": "広島タ",
+      "numbers": "69",
+      "origin": "新座タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 24,
+      "destination": "札幌タ",
+      "finished": false,
+      "location": "北高岩",
+      "numbers": "5086～3083～83",
+      "origin": "百済タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "仙台タ",
+      "finished": false,
+      "location": "郡山タ",
+      "numbers": "3073",
+      "origin": "東京タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "札幌タ",
+      "finished": false,
+      "location": "青森信",
+      "numbers": "3059",
+      "origin": "隅田川",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "仙台タ",
+      "finished": false,
+      "location": "宇都宮タ",
+      "numbers": "5088～3089",
+      "origin": "百済タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "八戸貨物",
+      "finished": false,
+      "location": "宇都宮",
+      "numbers": "3098～1098～4083",
+      "origin": "名古屋タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "仙台タ",
+      "finished": false,
+      "location": "黒磯",
+      "numbers": "1084～4089",
+      "origin": "大阪タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 26,
+      "destination": "札幌タ",
+      "finished": false,
+      "location": "青森信",
+      "numbers": "3051",
+      "origin": "隅田川",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "仙台タ",
+      "finished": false,
+      "location": "大宮",
+      "numbers": "5070～4071",
+      "origin": "福岡タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "札幌タ",
+      "finished": false,
+      "location": "岩切",
+      "numbers": "2051～51",
+      "origin": "仙台タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "東京タ",
+      "finished": false,
+      "location": "鹿島台",
+      "numbers": "76～3076",
+      "origin": "東青森",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "隅田川",
+      "finished": false,
+      "location": "掛澗",
+      "numbers": "3054",
+      "origin": "札幌タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "宇都宮タ",
+      "finished": false,
+      "location": "東室蘭",
+      "numbers": "3060",
+      "origin": "札幌タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 26,
+      "destination": "隅田川",
+      "finished": false,
+      "location": "東室蘭",
+      "numbers": "3050",
+      "origin": "札幌タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "名古屋タ",
+      "finished": false,
+      "location": "好摩",
+      "numbers": "3086～1097～3097",
+      "origin": "札幌タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "札幌タ",
+      "finished": false,
+      "location": "函館貨物",
+      "numbers": "4091～3091",
+      "origin": "吹田タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "札幌タ",
+      "finished": false,
+      "location": "久根別",
+      "numbers": "4097～3097",
+      "origin": "新潟タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "札幌タ",
+      "finished": false,
+      "location": "秋田貨物",
+      "numbers": "4061",
+      "origin": "大阪タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": null,
+      "depDay": 25,
+      "destination": "名古屋タ",
+      "finished": false,
+      "location": "東室蘭",
+      "numbers": "3094～4094～4084",
+      "origin": "札幌タ",
+      "stopped": true
+    },
+    {
+      "delayMinutes": 1378,
+      "depDay": 24,
+      "destination": "隅田川",
+      "finished": true,
+      "location": "終着",
+      "numbers": "3058",
+      "origin": "帯広貨物",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 1297,
+      "depDay": 25,
+      "destination": "札幌タ",
+      "finished": false,
+      "location": "盛岡タ",
+      "numbers": "3096～1096～3087",
+      "origin": "名古屋タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 1224,
+      "depDay": 25,
+      "destination": "越谷タ",
+      "finished": false,
+      "location": "大宮操",
+      "numbers": "3062",
+      "origin": "札幌タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 973,
+      "depDay": 25,
+      "destination": "東青森",
+      "finished": false,
+      "location": "東鷲宮",
+      "numbers": "3079～79",
+      "origin": "隅田川",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 918,
+      "depDay": 25,
+      "destination": "隅田川",
+      "finished": false,
+      "location": "大宮",
+      "numbers": "3070",
+      "origin": "八戸貨物",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 812,
+      "depDay": 25,
+      "destination": "仙台タ",
+      "finished": false,
+      "location": "小牛田",
+      "numbers": "50～2050",
+      "origin": "札幌タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 801,
+      "depDay": 25,
+      "destination": "名古屋タ",
+      "finished": false,
+      "location": "熱海",
+      "numbers": "80～3080～3071～3073",
+      "origin": "札幌タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 797,
+      "depDay": 25,
+      "destination": "隅田川",
+      "finished": false,
+      "location": "大宮",
+      "numbers": "3056",
+      "origin": "札幌タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 712,
+      "depDay": 25,
+      "destination": "広島タ",
+      "finished": false,
+      "location": "吹田タ",
+      "numbers": "4066～1067",
+      "origin": "宇都宮タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 681,
+      "depDay": 25,
+      "destination": "百済タ",
+      "finished": false,
+      "location": "吹田タ",
+      "numbers": "4064～2057～3057",
+      "origin": "仙台タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 661,
+      "depDay": 25,
+      "destination": "新座タ",
+      "finished": false,
+      "location": "氏家",
+      "numbers": "3078",
+      "origin": "八戸貨物",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 643,
+      "depDay": 25,
+      "destination": "仙台タ",
+      "finished": true,
+      "location": "終着",
+      "numbers": "6091",
+      "origin": "隅田川",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 593,
+      "depDay": 25,
+      "destination": "相模貨物",
+      "finished": false,
+      "location": "大宮",
+      "numbers": "94",
+      "origin": "札幌タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 587,
+      "depDay": 25,
+      "destination": "福岡タ",
+      "finished": false,
+      "location": "米原",
+      "numbers": "4070～1073",
+      "origin": "仙台タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 564,
+      "depDay": 25,
+      "destination": "広島タ",
+      "finished": false,
+      "location": "米原",
+      "numbers": "4084～5085",
+      "origin": "仙台タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 522,
+      "depDay": 25,
+      "destination": "倉賀野",
+      "finished": true,
+      "location": "終着",
+      "numbers": "1056～4057",
+      "origin": "福岡タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 481,
+      "depDay": 25,
+      "destination": "東京タ",
+      "finished": true,
+      "location": "終着",
+      "numbers": "5052",
+      "origin": "福岡タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 465,
+      "depDay": 25,
+      "destination": "隅田川",
+      "finished": true,
+      "location": "終着",
+      "numbers": "6090",
+      "origin": "仙台タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 453,
+      "depDay": 26,
+      "destination": "新座タ",
+      "finished": false,
+      "location": "黒磯",
+      "numbers": "3072",
+      "origin": "仙台タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 343,
+      "depDay": 26,
+      "destination": "札幌タ",
+      "finished": false,
+      "location": "黒磯",
+      "numbers": "3096～1096～3087",
+      "origin": "名古屋タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 339,
+      "depDay": 25,
+      "destination": "名古屋タ",
+      "finished": true,
+      "location": "終着",
+      "numbers": "4080～5091～3091",
+      "origin": "仙台タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 333,
+      "depDay": 26,
+      "destination": "札幌タ",
+      "finished": false,
+      "location": "本宮",
+      "numbers": "3053",
+      "origin": "隅田川",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 332,
+      "depDay": 25,
+      "destination": "仙台タ",
+      "finished": false,
+      "location": "白石",
+      "numbers": "3090～5090～4081",
+      "origin": "名古屋タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 321,
+      "depDay": 25,
+      "destination": "陸前山王",
+      "finished": false,
+      "location": "郡山",
+      "numbers": "2058～4059",
+      "origin": "吹田タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 298,
+      "depDay": 25,
+      "destination": "百済タ",
+      "finished": false,
+      "location": "吹田タ",
+      "numbers": "4077～4076",
+      "origin": "八戸貨物",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 193,
+      "depDay": 25,
+      "destination": "大阪タ",
+      "finished": true,
+      "location": "終着",
+      "numbers": "4060",
+      "origin": "札幌タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 151,
+      "depDay": 25,
+      "destination": "福岡タ",
+      "finished": false,
+      "location": "岩田",
+      "numbers": "63",
+      "origin": "東京タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 138,
+      "depDay": 25,
+      "destination": "大館",
+      "finished": true,
+      "location": "終着",
+      "numbers": "2091～2093",
+      "origin": "隅田川",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 129,
+      "depDay": 26,
+      "destination": "仙台タ",
+      "finished": false,
+      "location": "小山",
+      "numbers": "3073",
+      "origin": "東京タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 82,
+      "depDay": 25,
+      "destination": "福岡タ",
+      "finished": false,
+      "location": "大畠",
+      "numbers": "1051",
+      "origin": "東京タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 77,
+      "depDay": 25,
+      "destination": "福岡タ",
+      "finished": false,
+      "location": "横川",
+      "numbers": "4056～5057",
+      "origin": "倉賀野",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 62,
+      "depDay": 26,
+      "destination": "福岡タ",
+      "finished": false,
+      "location": "幡生操",
+      "numbers": "1055",
+      "origin": "東京タ",
+      "stopped": false
+    },
+    {
+      "delayMinutes": 43,
+      "depDay": 25,
+      "destination": "東京タ",
+      "finished": true,
+      "location": "終着",
+      "numbers": "1068",
+      "origin": "広島タ",
+      "stopped": false
+    }
+  ]
+}

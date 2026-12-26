@@ -1,0 +1,23 @@
+name: fetch-jr-freight-status
+on:
+  schedule:
+    # 毎時17分（UTC 21,22,23,0-15時 = JST 6-24時、深夜1-6時は除く）
+    - cron: "17 21,22,23,0-15 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch JR Freight status page
+        run: |
+          curl -fsSL -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" -e "https://www.jrfreight.co.jp/" "https://www.jrfreight.co.jp/i_daiya.html" -o i_daiya.html
+          ls -l i_daiya.html
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add i_daiya.html
+          if git diff --cached --quiet; then echo "no change"; else git commit -m "Update JR Freight status snapshot" && git push; fi
